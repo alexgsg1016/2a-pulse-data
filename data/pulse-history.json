@@ -11,7 +11,7 @@
   "volume": 0.1
  },
  "note": "Append-only daily archive. Each row is one completed UTC day. recorded = backfill (reconstructed when the archive started), daily (computed the morning after that day closed) or catch-up (a missed day filled in later).",
- "updated_at_utc": "2026-12-05T09:24:37.083Z",
+ "updated_at_utc": "2026-12-06T09:04:54.205Z",
  "rows": [
   {
    "date": "2026-06-29",
@@ -4146,6 +4146,32 @@
    "method": "v0.2",
    "recorded": "daily",
    "computed_at_utc": "2026-12-05T09:24:37Z"
+  },
+  {
+   "date": "2026-12-05",
+   "score": 18.4,
+   "band": "Extreme fear",
+   "momentum": 0,
+   "volatility": 8.4,
+   "funding": 23.6,
+   "stablecoins": 5.2,
+   "volume": 100,
+   "pts_momentum": 0,
+   "pts_volatility": 1.7,
+   "pts_funding": 5.9,
+   "pts_stablecoins": 0.8,
+   "pts_volume": 10,
+   "btc_close_usd": 43042,
+   "raw_momentum_pct_vs_30d_avg": -31.8061,
+   "raw_volatility_ratio_14d_90d": 1.6925,
+   "raw_funding_pct_per_8h": -0.000277,
+   "raw_stablecoin_change_pct_30d": -4.4758,
+   "raw_volume_ratio_7d_30d": 1.511,
+   "fear_greed_altme": 9,
+   "price_source": "CoinGecko",
+   "method": "v0.2",
+   "recorded": "daily",
+   "computed_at_utc": "2026-12-06T09:04:54Z"
   }
  ]
 }
